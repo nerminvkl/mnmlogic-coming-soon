@@ -19,7 +19,7 @@
     <div class="divider"></div>
 
     <div class="slogan">Web &amp; Software<br /><em>Built to last.</em></div>
-    <p class="tagline">Dizajniramo i gradimo web aplikacije i poslovni softver za kompanije širom BiH i regije.</p>
+    <p class="tagline">Web stranice, online prodavnice i poslovni softver po mjeri — od ideje i dizajna do lansiranja i podrške.</p>
 
     <div class="contact-wrap">
       <span class="contact-label">Kontaktirajte nas</span>
@@ -39,9 +39,59 @@
       </div>
     </div>
 
-    <span class="location">🇧🇦 Velika Kladuša, BiH</span>
+    <section class="partners" aria-label="Partneri koji nam vjeruju">
+      <div class="partners-head">
+        <span class="contact-label">Reference</span>
+        <h2 class="partners-title">Partneri koji nam <em>vjeruju</em></h2>
+      </div>
+      <div class="marquee">
+        <!-- Zamijenite nazive pravim partnerima; za logo koristite <img src="..." alt="Naziv" /> unutar .partner -->
+        <ul class="marquee-track">
+          <li class="partner">Prodata d.o.o.</li>
+          <li class="partner">Refix d.o.o.</li>
+          <li class="partner">Belvedere caffe bar</li>
+          <li class="partner">Moj stan d.o.o.</li>
+          <li class="partner">Arilux d.o.o.</li>
+          <li class="partner">Leamax d.o.o.</li>
+          <li class="partner">Apoteka SL MEDIC</li>
+          <li class="partner">SUDO-LUKA d.o.o.</li>
+          <li class="partner">Reprezent.ba</li>
+          <li class="partner">Library d.o.o.</li>
+        </ul>
+      </div>
+    </section>
+
+    <span class="location">
+      <svg class="flag" viewBox="0 0 800 400" aria-hidden="true">
+        <defs>
+          <polygon id="ba-star" fill="#fff" transform="scale(30)" points="0,-1 0.2245,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.2245,-0.309"/>
+        </defs>
+        <rect width="800" height="400" fill="#002395"/>
+        <polygon points="221,0 621,0 621,400" fill="#FECB00"/>
+        <use href="#ba-star" x="121" y="0"/>
+        <use href="#ba-star" x="171" y="50"/>
+        <use href="#ba-star" x="221" y="100"/>
+        <use href="#ba-star" x="271" y="150"/>
+        <use href="#ba-star" x="321" y="200"/>
+        <use href="#ba-star" x="371" y="250"/>
+        <use href="#ba-star" x="421" y="300"/>
+        <use href="#ba-star" x="471" y="350"/>
+        <use href="#ba-star" x="521" y="400"/>
+      </svg>
+      Velika Kladuša, BiH
+    </span>
 
   </div>
+  <script>
+    // Duplira listu partnera kako bi skrol išao u beskonačnom krugu bez prekida
+    document.querySelectorAll('.marquee-track').forEach(function (track) {
+      Array.from(track.children).forEach(function (item) {
+        var clone = item.cloneNode(true);
+        clone.setAttribute('aria-hidden', 'true');
+        track.appendChild(clone);
+      });
+    });
+  </script>
   <script src="grid.js"></script>
 </body>
 </html>

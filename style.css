@@ -167,6 +167,102 @@ body::before {
   flex-shrink: 0;
 }
 
+/* Partners marquee */
+.partners {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  margin-top: 96px;
+  width: 100%;
+  max-width: 1040px;
+  animation: fadeUp 0.9s 0.55s cubic-bezier(0.22,1,0.36,1) both;
+}
+
+.partners-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.partners-head .contact-label { color: var(--blue); }
+
+.partners-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.partners-title em {
+  font-style: normal;
+  color: var(--blue);
+}
+
+.marquee {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 26px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(90deg, transparent, rgba(39,154,241,0.05), transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  list-style: none;
+  animation: marquee 86s linear infinite;
+}
+
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+.partner {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  padding-right: 56px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: rgba(247,247,255,0.72);
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.partner::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 0 10px rgba(39,154,241,0.7);
+}
+
+.partner:hover { color: var(--white); }
+
+.partner img {
+  height: 36px;
+  width: auto;
+  opacity: 0.55;
+  filter: grayscale(1) brightness(1.6);
+  transition: opacity 0.2s, filter 0.2s;
+}
+
+.partner:hover img { opacity: 1; filter: none; }
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
 /* Location badge */
 .location {
   margin-top: 64px;
@@ -174,7 +270,17 @@ body::before {
   color: var(--muted);
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   animation: fadeUp 0.9s 0.6s cubic-bezier(0.22,1,0.36,1) both;
+}
+
+.location .flag {
+  width: 20px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
 }
 
 @keyframes fadeUp {
@@ -189,4 +295,20 @@ body::before {
 @media (max-width: 480px) {
   .slogan { font-size: 1.55rem; }
   .tagline { font-size: 0.88rem; }
+
+  .stage { padding: 36px 20px; }
+  .divider { margin: 28px 0; }
+  .contact-wrap { margin-top: 36px; }
+
+  .partners { margin-top: 56px; gap: 20px; }
+  .marquee {
+    padding: 18px 0;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  }
+  .partner { font-size: 1rem; gap: 28px; padding-right: 28px; }
+  .partner::after { width: 5px; height: 5px; }
+  .marquee-track { animation-duration: 56s; }
+
+  .location { margin-top: 36px; }
 }
