@@ -45,7 +45,6 @@
         <h2 class="partners-title">Partneri koji nam <em>vjeruju</em></h2>
       </div>
       <div class="marquee">
-        <!-- Zamijenite nazive pravim partnerima; za logo koristite <img src="..." alt="Naziv" /> unutar .partner -->
         <ul class="marquee-track">
           <li class="partner">Prodata d.o.o.</li>
           <li class="partner">Refix d.o.o.</li>
@@ -83,7 +82,6 @@
 
   </div>
   <script>
-    // Duplira listu partnera kako bi skrol išao u beskonačnom krugu bez prekida
     document.querySelectorAll('.marquee-track').forEach(function (track) {
       Array.from(track.children).forEach(function (item) {
         var clone = item.cloneNode(true);
