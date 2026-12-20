@@ -1,0 +1,22 @@
+# MNM Logic
+
+> MNM Logic je web i software studio iz Velike Kladuše (Bosna i Hercegovina). Izrađujemo web stranice, online prodavnice i poslovni softver po mjeri — od ideje i dizajna do lansiranja i podrške.
+> MNM Logic is a web and software studio based in Velika Kladuša, Bosnia and Herzegovina. We build websites, online stores and custom business software, from idea and design through launch and support.
+
+## Usluge / Services
+
+- Web stranice / Websites: moderne, brze web stranice za firme, obrte i institucije.
+- Online prodavnice / Online stores: web shop s upravljanjem proizvodima i narudžbama te integracijama s vanjskim sistemima.
+- Poslovni softver po mjeri / Custom business software: aplikacije prilagođene poslovnim procesima klijenta.
+- Podrška i održavanje / Support and maintenance: ažuriranja i tehnička podrška nakon lansiranja.
+
+## Kontakt / Contact
+
+- Email: info@mnmlogic.com
+- Telefon / Phone: +387 61 850 208
+- Lokacija / Location: Velika Kladuša, Bosna i Hercegovina
+- Jezik / Language: bosanski (bs), English
+
+## Stranice / Pages
+
+- [Početna / Home](https://mnmlogic.com/): pregled usluga, kontakt i reference.
