@@ -2,6 +2,7 @@
 # Search engines and AI assistants are welcome to crawl and cite this site.
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # AI search, assistant and training crawlers (explicitly allowed)
