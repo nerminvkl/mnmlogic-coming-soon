@@ -1,15 +1,20 @@
 (function () {
-  const canvas = document.createElement('canvas');
-  canvas.id = 'grid-canvas';
-  Object.assign(canvas.style, {
-    position: 'fixed',
-    inset: '0',
-    width: '100%',
-    height: '100%',
-    zIndex: '0',
-    pointerEvents: 'none',
-  });
-  document.body.prepend(canvas);
+  // The canvas normally exists in the HTML (so its background paints immediately);
+  // create it here only as a fallback.
+  let canvas = document.getElementById('grid-canvas');
+  if (!canvas) {
+    canvas = document.createElement('canvas');
+    canvas.id = 'grid-canvas';
+    Object.assign(canvas.style, {
+      position: 'fixed',
+      inset: '0',
+      width: '100%',
+      height: '100%',
+      zIndex: '0',
+      pointerEvents: 'none',
+    });
+    document.body.prepend(canvas);
+  }
 
   const ctx = canvas.getContext('2d');
   const CELL = 60;
