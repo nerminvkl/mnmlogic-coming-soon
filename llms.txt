@@ -20,3 +20,6 @@
 ## Stranice / Pages
 
 - [Početna / Home](https://mnmlogic.com/): pregled usluga, kontakt i reference.
+- [Homepage as Markdown](https://mnmlogic.com/index.md): the same content in plain Markdown.
+- [Site map (Markdown)](https://mnmlogic.com/sitemap.md): list of pages and machine-readable files.
+- [Notes for AI agents](https://mnmlogic.com/AGENTS.md): how to read and cite this site.
