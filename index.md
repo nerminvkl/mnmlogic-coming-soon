@@ -13,7 +13,7 @@ MNM Logic je web i software studio iz Velike Kladuše (Bosna i Hercegovina). Web
 
 ## Reference
 
-Partneri koji nam vjeruju: Prodata d.o.o., Refix d.o.o., Belvedere caffe bar, Moj stan d.o.o., Arilux d.o.o., Leamax d.o.o., Apoteka SL MEDIC, SUDO-LUKA d.o.o., Reprezent.ba, Library d.o.o.
+Partneri koji nam vjeruju: Prodata d.o.o., Refix d.o.o., Belvedere caffe bar, Moj stan d.o.o., Arilux d.o.o., Leamax d.o.o., Apoteka SL MEDIC, SUDO-LUKA d.o.o., Reprezent.ba, Library d.o.o., TOTAL SERVIS
 
 ## Kontakt
 
