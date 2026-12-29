@@ -106,6 +106,11 @@ h2 span{color:var(--t3)}
 /* products */
 .prod>*{min-width:0}
 .prod{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center;margin-top:56px}
+.prod.rev{grid-template-columns:minmax(0,6fr) minmax(0,5fr);margin-top:96px}
+.prod.rev>:first-child{order:2}
+.devshot{position:relative;margin:0;border-radius:24px;overflow:hidden;background:var(--blue-deep)}
+.devshot img{display:block;width:100%;height:auto}
+.devshot figcaption{position:absolute;right:16px;bottom:16px;font-size:12px;color:#fff;background:rgba(14,13,15,.6);border-radius:8px;padding:4px 10px}
 .prod h3{font-size:clamp(28px,3vw,36px);line-height:1.1;margin-bottom:16px}
 .prod .lead{margin-top:0;font-size:17px}
 .autos{margin-top:32px}
@@ -196,6 +201,7 @@ textarea.f{min-height:96px;resize:vertical}
 .form .btn:hover{background:#4aaef5}
 .form small{font-size:13px;color:var(--t3);text-align:center}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cf-slot{display:flex;justify-content:center;min-height:0}
 .msg{font-size:14px;text-align:center;min-height:20px}
 .msg.err{color:#ff9b9b}
 
@@ -212,7 +218,9 @@ footer a:hover{color:var(--t1)}
   nav ul{display:none}
   .hero{grid-template-columns:1fr;gap:48px;padding-bottom:72px}
   .grid4{grid-template-columns:repeat(2,1fr)}
-  .prod{grid-template-columns:minmax(0,1fr);gap:40px}
+  .prod,.prod.rev{grid-template-columns:minmax(0,1fr);gap:40px}
+  .prod.rev{margin-top:72px}
+  .prod.rev>:first-child{order:0}
   .cases{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
   .why{grid-template-columns:1fr}

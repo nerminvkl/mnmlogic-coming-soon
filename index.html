@@ -249,9 +249,23 @@
             </div>
           </div>
         </div>
-        <div class="mini">
-          <div><h3>MNM SYNC za autosalone</h3><p>Jedan unos vozila objavljuje oglas na webu salona i na OLX.ba. Uz to ponude, predračuni i računi online, na jednom mjestu.</p></div>
-          <a class="btn" href="#kontakt">Zatražite demo</a>
+        <div class="prod rev">
+          <div>
+            <h3>MNM SYNC</h3>
+            <p class="lead">Web aplikacija za autosalone. Vozilo upišete jednom, a oglas se objavi na sajtu salona i na OLX.ba. Ponude, fakture i kupci su na istom mjestu.</p>
+            <ul class="autos">
+              <li class="auto"><svg class="i" aria-hidden="true"><use href="#car"/></svg><div><b>Jedan unos, dva oglasa</b>Vozilo se objavljuje na webu salona i na OLX.ba.</div></li>
+              <li class="auto"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><div><b>Ponude i fakture online</b>Izrada i evidencija na jednom mjestu, uz pregled neplaćenih faktura.</div></li>
+              <li class="auto"><svg class="i" aria-hidden="true"><use href="#pkg"/></svg><div><b>Vozila i kupci u evidenciji</b>Sva vozila, kupci i podaci o firmi iz jednog sučelja.</div></li>
+              <li class="auto"><svg class="i" aria-hidden="true"><use href="#chk"/></svg><div><b>Pregled poslovanja</b>Broj vozila, aktivni oglasi, prihod i otvorene ponude na početnoj stranici.</div></li>
+            </ul>
+            <div class="chips"><span>Radi u pregledniku</span><span>OLX.ba</span><span>Sajt salona</span><span>Fakture i ponude</span></div>
+            <a class="btn" style="margin-top:32px" href="#kontakt">Zatražite demo<svg class="i" aria-hidden="true"><use href="#arr"/></svg></a>
+          </div>
+          <figure class="devshot">
+            <img src="/mnm-sync.jpg" width="1600" height="1067" loading="lazy" decoding="async" alt="MNM SYNC na ekranu računara: početna stranica s pregledom vozila, faktura i ponuda (demo podaci)">
+            <figcaption>Demo podaci</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -315,6 +329,8 @@
           </select>
           <label class="sr" for="f-msg">Opis projekta</label><textarea class="f" id="f-msg" name="message" placeholder="Ukratko opišite projekat"></textarea>
           <div class="hp" aria-hidden="true"><label>Ne popunjavajte<input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+          <div class="cf-slot" id="cf-slot"></div>
           <button class="btn" type="submit">Pošaljite upit</button>
           <p class="msg" role="status" aria-live="polite"></p>
           <small>Odgovaramo u roku 24 sata. Podaci se ne dijele.</small>
