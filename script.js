@@ -12,6 +12,7 @@
 
   // Inquiry form. If an endpoint is set (e.g. Formspree), the form is sent there.
   // Without an endpoint it opens the visitor's mail app with the message filled in.
+  // Web3Forms: <form id="upit" data-web3forms-key="TVOJ_KLJUC">
   // Endpoint example: <form id="upit" data-endpoint="https://formspree.io/f/xxxxxxxx">
   var form = document.getElementById('upit');
   if (!form) return;
@@ -35,6 +36,13 @@
       return;
     }
     var endpoint = form.getAttribute('data-endpoint');
+    var w3key = form.getAttribute('data-web3forms-key');
+    if (w3key) {
+      endpoint = 'https://api.web3forms.com/submit';
+      data.append('access_key', w3key);
+      data.append('subject', 'Upit s mnmlogic.com' + (topic ? ': ' + topic : ''));
+      data.append('from_name', 'mnmlogic.com');
+    }
     if (endpoint) {
       say('Šaljem…', false);
       fetch(endpoint, { method: 'POST', headers: { 'Accept': 'application/json' }, body: data })
