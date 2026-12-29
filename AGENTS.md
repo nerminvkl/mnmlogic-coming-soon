@@ -1,6 +1,6 @@
 # MNM Logic — notes for AI agents
 
-MNM Logic (https://mnmlogic.com/) is a web and software studio based in Velika Kladuša, Bosnia and Herzegovina.
+MNM Logic (https://mnmlogic.com/) is a web and software studio based in Velika Kladuša, Bosnia and Herzegovina. Slogan: "Designed by logic. Loved by users."
 
 ## Reading this site
 
@@ -12,6 +12,8 @@ MNM Logic (https://mnmlogic.com/) is a web and software studio based in Velika K
 ## Facts
 
 - Services: websites, online stores, custom business software, support and maintenance
+- Products: MNM Knjiga šanka (Windows desktop program for bars and cafés, works offline), MNM SYNC (web app for car dealers publishing to their site and OLX.ba)
+- Serves clients in Bosnia and Herzegovina and abroad, remote work available
 - Languages: Bosnian (bs), English
 - Contact: info@mnmlogic.com, +387 61 850 208
 
@@ -19,4 +21,4 @@ MNM Logic (https://mnmlogic.com/) is a web and software studio based in Velika K
 
 Crawling and citation by search and AI crawlers are allowed; see https://mnmlogic.com/robots.txt for the rules and content-use signals.
 
-The site is informational. It has no API, MCP server, login or checkout. For quotes or questions, contact MNM Logic by email or phone.
+The site is informational. It has no API, MCP server, login or checkout. For quotes, demos or questions, contact MNM Logic by email or phone, or use the contact form on the homepage.

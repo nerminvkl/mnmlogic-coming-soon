@@ -1,25 +1,30 @@
 # MNM Logic
 
-> MNM Logic je web i software studio iz Velike Kladuše (Bosna i Hercegovina). Izrađujemo web stranice, online prodavnice i poslovni softver po mjeri — od ideje i dizajna do lansiranja i podrške.
-> MNM Logic is a web and software studio based in Velika Kladuša, Bosnia and Herzegovina. We build websites, online stores and custom business software, from idea and design through launch and support.
+> MNM Logic je web i software studio iz Velike Kladuše (Bosna i Hercegovina). Izrađujemo web stranice, online prodavnice i poslovni softver po mjeri za firme u BiH i inostranstvu. Slogan: Designed by logic. Loved by users.
+> MNM Logic is a web and software studio based in Velika Kladuša, Bosnia and Herzegovina. We build websites, online stores and custom business software for clients in Bosnia and Herzegovina and abroad, from idea and design through launch and support.
 
 ## Usluge / Services
 
-- Web stranice / Websites: moderne, brze web stranice za firme, obrte i institucije.
-- Online prodavnice / Online stores: web shop s upravljanjem proizvodima i narudžbama te integracijama s vanjskim sistemima.
-- Poslovni softver po mjeri / Custom business software: aplikacije prilagođene poslovnim procesima klijenta.
-- Podrška i održavanje / Support and maintenance: ažuriranja i tehnička podrška nakon lansiranja.
+- Web stranice / Websites: brza web stranica koja se pronalazi na Googleu i pretvara posjetioce u upite.
+- Online prodavnice / Online stores: web shop s upravljanjem proizvodima i narudžbama, povezan s dobavljačima i vanjskim sistemima.
+- Poslovni softver po mjeri / Custom business software: aplikacije za evidencije, obračune i izvještaje.
+- Podrška i održavanje / Support and maintenance: ažuriranja, popravke i tehnička podrška nakon lansiranja.
+
+## Proizvodi / Products
+
+- MNM Knjiga šanka: Windows program koji zamjenjuje papirni obrazac šanka (dnevni unos, automatski prenos ostatka, obračun utroška i iznosa, rashodi, zaključivanje dana, štampa, izvoz u Excel). Radi bez interneta, baza je šifrovana. / Windows program replacing the paper bar ledger; works offline with an encrypted database.
+- MNM SYNC: aplikacija za autosalone, jedan unos objavljuje oglas na webu i na OLX.ba, uz ponude, predračune i račune. / App for car dealers: one entry publishes a listing to the dealer's site and OLX.ba, with quotes and invoices.
 
 ## Kontakt / Contact
 
 - Email: info@mnmlogic.com
 - Telefon / Phone: +387 61 850 208
-- Lokacija / Location: Velika Kladuša, Bosna i Hercegovina
+- Lokacija / Location: Velika Kladuša, Bosna i Hercegovina (remote work available)
 - Jezik / Language: bosanski (bs), English
 
 ## Stranice / Pages
 
-- [Početna / Home](https://mnmlogic.com/): pregled usluga, kontakt i reference.
+- [Početna / Home](https://mnmlogic.com/): usluge, proizvodi, reference, način rada i kontakt.
 - [Homepage as Markdown](https://mnmlogic.com/index.md): the same content in plain Markdown.
 - [Site map (Markdown)](https://mnmlogic.com/sitemap.md): list of pages and machine-readable files.
 - [Notes for AI agents](https://mnmlogic.com/AGENTS.md): how to read and cite this site.

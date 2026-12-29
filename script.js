@@ -1,0 +1,56 @@
+(function () {
+  'use strict';
+
+  // Partner marquee: duplicate the items once so the loop is seamless.
+  document.querySelectorAll('.marquee-track').forEach(function (track) {
+    Array.from(track.children).forEach(function (item) {
+      var clone = item.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      track.appendChild(clone);
+    });
+  });
+
+  // Inquiry form. If an endpoint is set (e.g. Formspree), the form is sent there.
+  // Without an endpoint it opens the visitor's mail app with the message filled in.
+  // Endpoint example: <form id="upit" data-endpoint="https://formspree.io/f/xxxxxxxx">
+  var form = document.getElementById('upit');
+  if (!form) return;
+  var msg = form.querySelector('.msg');
+
+  function say(text, isError) {
+    msg.textContent = text;
+    msg.className = 'msg' + (isError ? ' err' : '');
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var data = new FormData(form);
+    if (data.get('website')) return; // honeypot
+    var name = (data.get('name') || '').trim();
+    var contact = (data.get('contact') || '').trim();
+    var topic = data.get('topic') || '';
+    var text = (data.get('message') || '').trim();
+    if (!name || !contact) {
+      say('Upišite ime i e-mail ili telefon.', true);
+      return;
+    }
+    var endpoint = form.getAttribute('data-endpoint');
+    if (endpoint) {
+      say('Šaljem…', false);
+      fetch(endpoint, { method: 'POST', headers: { 'Accept': 'application/json' }, body: data })
+        .then(function (r) {
+          if (!r.ok) throw new Error('bad status');
+          form.reset();
+          say('Hvala, upit je poslan. Javljamo se u roku 24 sata.', false);
+        })
+        .catch(function () {
+          say('Slanje nije uspjelo. Pišite nam na info@mnmlogic.com.', true);
+        });
+      return;
+    }
+    var subject = 'Upit s mnmlogic.com' + (topic ? ': ' + topic : '');
+    var body = 'Ime: ' + name + '\nKontakt: ' + contact + (topic ? '\nTema: ' + topic : '') + '\n\n' + text;
+    window.location.href = 'mailto:info@mnmlogic.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    say('Otvaramo vašu e-mail aplikaciju. Ako se ne otvori, pišite na info@mnmlogic.com.', false);
+  });
+})();
